@@ -77,7 +77,7 @@ def main():
     if notes_list:
         by_id = {c["ID"]: c for c in cases}
         og_notes = copy_og_notes(notes_list)
-        write("notes/index.html", build_notes_index(cfg, notes_list, og_notes))
+        write("notes/index.html", build_notes_index(cfg, notes_list, og_notes, by_id))
         for n in notes_list:
             write(f"notes/{n['slug']}/index.html", build_note(cfg, n, notes_list, by_id, og_notes))
         print(f"図鑑ノート {len(notes_list)}本")

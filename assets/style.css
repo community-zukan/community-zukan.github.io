@@ -841,6 +841,26 @@ main { flex: 1 0 auto; }
 .note-card-body strong { font-family: var(--font-display); font-weight: 500; font-size: 16px; line-height: 1.5; }
 .note-card-body span { font-size: 13px; color: var(--text-body); line-height: 1.7; }
 .note-card-body small { font-size: 12px; color: var(--text-sub); }
+/* 図鑑ノートの一覧の検索欄・種別のボタン・「もっと見る」（2026-12-14。観測所の観測ノートの一覧と同じ形。assets/notes.js） */
+.note-filter { margin-top: var(--space-6); background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-card); padding: 20px; box-shadow: var(--shadow-card); }
+.note-filter-q { position: relative; }
+.note-filter-q svg { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--text-sub); pointer-events: none; }
+.note-filter-q input { width: 100%; height: 48px; padding: 0 16px 0 42px; border: 1px solid var(--tint-line); border-radius: var(--radius-md); background: var(--base); font: inherit; font-size: 16px; color: var(--ink); }
+.note-filter-q input:focus { outline: 2px solid var(--sky); outline-offset: 1px; border-color: var(--sky); }
+.note-chips { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: 14px; }
+.note-chip { min-height: 44px; padding: 0 16px; border-radius: var(--radius-pill); border: 1px solid var(--tint-line); background: var(--card); color: var(--ink); font: inherit; font-size: 14px; cursor: pointer; }
+.note-chip i { font-style: normal; margin-left: 6px; color: var(--text-sub); font-variant-numeric: tabular-nums; }
+.note-chip:hover { border-color: var(--sky); }
+.note-chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--base); font-weight: 600; }
+.note-chip[aria-pressed="true"] i { color: inherit; opacity: .75; }
+.note-chip:focus-visible, .note-reset:focus-visible { outline: 2px solid var(--sky); outline-offset: 2px; }
+.note-results { margin-top: var(--space-8); }
+.note-results-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--space-1) var(--space-4); margin-bottom: var(--space-4); }
+.note-results-head h2 { margin: 0; font-size: 22px; }
+.note-results-count { font-family: var(--font-sans); font-size: 16px; font-weight: 400; color: var(--text-sub); font-variant-numeric: tabular-nums; }
+.note-reset { min-height: 44px; padding: 0 4px; border: 0; background: none; color: var(--sky); font: inherit; font-size: 14px; text-decoration: underline; cursor: pointer; }
+.note-grid[hidden] { display: none; }
+.note-shown { margin: var(--space-2) 0 0; font-size: 13px; color: var(--text-sub); }
 .note-table-head { display: flex; align-items: center; gap: var(--space-2); font-size: 18px; margin: 0 0 var(--space-3); }
 .note-table-wrap { overflow-x: auto; margin: 0 0 var(--space-8); }
 .note-table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 14px; background: var(--card); border: 1px solid var(--line); }

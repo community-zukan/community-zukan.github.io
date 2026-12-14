@@ -151,12 +151,19 @@ def note_picture(n, og_notes, rel):
     return f'<picture class="note-card-pic">{sources}{img}</picture>' if sources else img
 
 
-def note_list(notes, og_notes, rel):
+def note_list(notes, og_notes, rel, by_id=None, list_id=""):
+    """記事カードの並び。by_id を渡すと、一覧の絞り込み（assets/notes.js）のために、種別を data-cat に、
+    紹介する事例の企業名・コミュニティ名を data-search に入れる（カードには出さず、検索だけに使う）。"""
     def li(n):
         meta = f"紹介する事例 {len(n['ids'])}件・{fmt_day(n['published'])}"
-        return (f'<li><a href="{rel}notes/{esc(n["slug"])}/">{note_picture(n, og_notes, rel)}'
+        data = ""
+        if by_id is not None:
+            names = " ".join(f"{c['企業名']} {c['_title']}" for c in note_cases(n, by_id))
+            data = f' data-cat="{esc(n["kind"])}" data-search="{esc(names)}"'
+        return (f'<li{data}><a href="{rel}notes/{esc(n["slug"])}/">{note_picture(n, og_notes, rel)}'
                 f'<span class="note-card-body"><strong>{esc(n["title"])}</strong><span>{esc(n["description"])}</span><small>{meta}</small></span></a></li>')
-    return '<ul class="note-grid">' + "".join(li(n) for n in notes) + "</ul>"
+    ident = f' id="{list_id}"' if list_id else ""
+    return f'<ul class="note-grid"{ident}>' + "".join(li(n) for n in notes) + "</ul>"
 
 
 def note_ai_anchor(n, cs):
@@ -213,8 +220,24 @@ def build_note(cfg, n, notes, by_id, og_notes):
                 og_image=note_image(n, og_notes), og_type="article", jsonld=[ld, crumbs])
 
 
-def build_notes_index(cfg, notes, og_notes):
+NOTES_PAGE_SIZE = 24  # 一覧で最初に見せる本数と、「もっと見る」で足す本数（観測所の観測ノートと同じ。2026-12-14）
+KIND_ORDER = ["社内", "ファン・顧客", "多企業"]
+
+
+def build_notes_index(cfg, notes, og_notes, by_id):
+    """図鑑ノートの一覧（2026-12-14。観測所の観測ノートの一覧と同じ形：黒田さんが見本 https://claude.ai/artifact/7esjVzRzZPuJwuBrnEbYqH で決めた）。
+    記事はすべて画像付きのカードで新しい順に書き出し、検索欄と種別のボタンで、その場で絞り込む（assets/notes.js）。
+    検索は題名・説明に加えて、紹介する事例の企業名・コミュニティ名でも当たる。
+    JavaScript が使えないときは、検索欄とボタンを出さず、全部のカードをそのまま見せる。"""
     rel = "../"
+    counts = {}
+    for n in notes:
+        if n["kind"]:
+            counts[n["kind"]] = counts.get(n["kind"], 0) + 1
+    kinds = sorted(counts, key=lambda k: (KIND_ORDER.index(k) if k in KIND_ORDER else len(KIND_ORDER), k))
+    chip = lambda value, label, num, on: (f'<button type="button" class="note-chip" data-cat="{esc(value)}" aria-pressed="{"true" if on else "false"}">'
+                                         f'{esc(label)}<i>{num}</i></button>')
+    chips = chip("", "すべて", len(notes), True) + "".join(chip(k, k, counts[k], False) for k in kinds)
     body = f"""
 <article class="wrap note-page">
   <nav class="crumbs" aria-label="パンくずリスト"><ol><li><a href="{rel}">事例一覧</a></li><li aria-current="page">{NOTES_LABEL}</li></ol></nav>
@@ -224,8 +247,31 @@ def build_notes_index(cfg, notes, og_notes):
     <p class="note-lead"><span>テーマごとに公開事例を読み比べて、</span><span>コミュニティ研究家の黒田悠介が</span><span>まとめた記事です。</span></p>
     <p class="note-count"><b>{len(notes)}</b>本の記事</p>
   </header>
-  {note_list(notes, og_notes, rel)}
+  <form id="nfilters" class="note-filter" action="./" method="get" role="search" data-page="{NOTES_PAGE_SIZE}" data-param="kind" data-noun="記事" hidden>
+    <div class="note-filter-q">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>
+      <input id="nq" type="search" name="q" aria-label="記事をことばで探す" placeholder="例：アルムナイ、Slack、立ち上げ" autocomplete="off">
+    </div>
+    <div class="note-chips" role="group" aria-label="種別で絞る">{chips}</div>
+  </form>
+  <section class="note-results">
+    <div class="note-results-head">
+      <h2><span id="note-results-title">すべての記事</span> <span id="note-results-count" class="note-results-count" aria-live="polite">{len(notes)}本</span></h2>
+      <button type="button" id="note-reset" class="note-reset" hidden>条件をはずす</button>
+    </div>
+    <div id="note-empty" class="empty" hidden>
+      <p><strong>この条件に合う記事は、まだありません。</strong></p>
+      <p>ことばを短くするか、種別の絞り込みをはずしてみてください。</p>
+      <button type="button" id="note-empty-reset" class="button">すべての記事を見る</button>
+    </div>
+    {note_list(notes, og_notes, rel, by_id, "note-list")}
+    <div class="more">
+      <button type="button" id="note-more" class="more-button" hidden>もっと見る</button>
+      <p id="note-shown" class="note-shown" hidden></p>
+    </div>
+  </section>
 </article>
+<script src="{rel}assets/notes.js?v={ver('notes.js')}" defer></script>
 """
     return page(cfg, title=NOTES_LABEL, description="テーマごとに企業コミュニティの公開事例を読み比べて、コミュニティ研究家の黒田悠介がまとめた記事です。",
                 path="notes/", body=body, depth=1)
