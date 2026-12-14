@@ -1,20 +1,31 @@
 {
-  "checked_at": "2026-12-07T12:17:39+09:00",
-  "cases": 1539,
-  "urls": 3321,
+  "checked_at": "2026-12-14T19:03:04+09:00",
+  "cases": 1714,
+  "urls": 3668,
   "summary": {
-    "正常": 3112,
-    "移転": 3,
-    "拒否": 168,
-    "要確認": 38
+    "正常": 3419,
+    "移転": 39,
+    "拒否": 195,
+    "要確認": 15
   },
   "this_run": {
-    "checked": 1533,
-    "planned": 1533,
-    "minutes": 29.9
+    "checked": 1486,
+    "planned": 1486,
+    "minutes": 23.9
   },
   "unchecked": 0,
   "items": [
+    {
+      "id": "F145",
+      "company": "かどや製油",
+      "title": "ごまラボ",
+      "url": "https://goma-lab.kadoya.com/",
+      "status": "要確認",
+      "http_status": 503,
+      "final_url": "",
+      "note": "サーバーの不具合（時間をおいて2回取り直しても同じでした）",
+      "checked": "2026-12-14"
+    },
     {
       "id": "F151",
       "company": "プレイド",
@@ -24,7 +35,7 @@
       "http_status": 404,
       "final_url": "",
       "note": "ページが見つかりません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F151",
@@ -35,7 +46,7 @@
       "http_status": 503,
       "final_url": "",
       "note": "サーバーの不具合（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F158",
@@ -46,7 +57,7 @@
       "http_status": 404,
       "final_url": "",
       "note": "ページが見つかりません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F159",
@@ -57,183 +68,18 @@
       "http_status": 404,
       "final_url": "",
       "note": "ページが見つかりません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
-      "id": "F167",
-      "company": "シャープ",
-      "title": "ホットクック部",
-      "url": "https://commune.co.jp/case/20250826_9646/",
+      "id": "M23",
+      "company": "一般社団法人日本コワーキングスペース&コミュニティマネージャー協会",
+      "title": "JCCO（認定コミュニティマネージャーのネットワーク）",
+      "url": "https://san-tatsu.jp/pressrelease/474051/",
       "status": "要確認",
       "http_status": 404,
       "final_url": "",
       "note": "ページが見つかりません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-12-07"
-    },
-    {
-      "id": "F168",
-      "company": "スマドリ",
-      "title": "SUMADORI-LAB.",
-      "url": "https://commune.co.jp/case/20250321_7912/",
-      "status": "要確認",
-      "http_status": 404,
-      "final_url": "",
-      "note": "ページが見つかりません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-12-07"
-    },
-    {
-      "id": "F266",
-      "company": "サラダクラブ",
-      "title": "サラダクラブパートナー",
-      "url": "https://www.saladclub.jp/health/health02/event20250830.html",
-      "status": "要確認",
-      "http_status": 404,
-      "final_url": "",
-      "note": "ページが見つかりません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-12-07"
-    },
-    {
-      "id": "F381",
-      "company": "ECOTONE",
-      "title": "Wellulu Club（睡眠上手になる会）",
-      "url": "https://community.wellulu.com/about/",
-      "status": "要確認",
-      "http_status": null,
-      "final_url": "",
-      "note": "ドメインが見つかりません",
-      "checked": "2026-12-07"
-    },
-    {
-      "id": "F40",
-      "company": "ウイングアーク１ｓｔ",
-      "title": "nest（ユーザー会）",
-      "url": "https://www.wingarc.com/nest/",
-      "status": "要確認",
-      "http_status": null,
-      "final_url": "",
-      "note": "つながりません（[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)）（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-12-07"
-    },
-    {
-      "id": "F480",
-      "company": "ワン・パブリッシング",
-      "title": "Fan! Fun! FYTTE",
-      "url": "https://one-publishing.co.jp/wp/wp-content/uploads/2026/05/fytte_mediadata_2026_ver1.pdf",
-      "status": "要確認",
-      "http_status": 404,
-      "final_url": "",
-      "note": "ページが見つかりません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-12-07"
-    },
-    {
-      "id": "F557",
-      "company": "マツリカ",
-      "title": "Mazricaユーザーコミュニティ",
-      "url": "https://product-senses.mazrica.com/senseslab/tips/mazricainnovationcity-20230303-1-2",
-      "status": "要確認",
-      "http_status": 410,
-      "final_url": "",
-      "note": "ページが見つかりません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-12-07"
-    },
-    {
-      "id": "F569",
-      "company": "横浜DeNAベイスターズ",
-      "title": "BlueMates（横浜DeNAベイスターズ オフィシャルファンクラブ）",
-      "url": "https://www.welcome.city.yokohama.jp/topics/tp_detail.php?tpid=T04119",
-      "status": "要確認",
-      "http_status": 307,
-      "final_url": "",
-      "note": "想定外の応答です",
-      "checked": "2026-12-07"
-    },
-    {
-      "id": "F584",
-      "company": "トヨタ自動車（LEXUS）",
-      "title": "LEXUS OVERTRAIL CAMP",
-      "url": "https://lexus.jp/models/overtrail_project/lexusovertrailcamp2023/",
-      "status": "要確認",
-      "http_status": 404,
-      "final_url": "",
-      "note": "ページが見つかりません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-12-07"
-    },
-    {
-      "id": "M17",
-      "company": "セキュアスカイ・テクノロジー",
-      "title": "セキュアスカイ What's Up",
-      "url": "https://www.dreamnews.jp/press/0000335851/items/4a7450",
-      "status": "要確認",
-      "http_status": 404,
-      "final_url": "",
-      "note": "ページが見つかりません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-12-07"
-    },
-    {
-      "id": "M17",
-      "company": "セキュアスカイ・テクノロジー",
-      "title": "セキュアスカイ What's Up",
-      "url": "https://www.dreamnews.jp/press/0000312508/items/fd45ff",
-      "status": "要確認",
-      "http_status": 404,
-      "final_url": "",
-      "note": "ページが見つかりません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-12-07"
-    },
-    {
-      "id": "M323",
-      "company": "マネーフォワードi（マネーフォワード Admina）",
-      "title": "うちの情シス",
-      "url": "https://admina.moneyforward.com/jp/community/240920",
-      "status": "要確認",
-      "http_status": 404,
-      "final_url": "",
-      "note": "ページが見つかりません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-12-07"
-    },
-    {
-      "id": "M339",
-      "company": "大丸有SDGs ACT5実行委員会（三菱地所ほか）、出光興産、三菱マテリアル",
-      "title": "大丸有アライネットワーク（ゆるっとアライ交流会）",
-      "url": "https://bestcalendar.jp/press/110601",
-      "status": "要確認",
-      "http_status": 410,
-      "final_url": "",
-      "note": "ページが見つかりません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-12-07"
-    },
-    {
-      "id": "M350",
-      "company": "The Business Continuity Institute（BCI）",
-      "title": "BCI日本支部 定例会",
-      "url": "https://www.thebci.org/event-detail/fy2025-third-regular-meeting.html",
-      "status": "要確認",
-      "http_status": 404,
-      "final_url": "",
-      "note": "ページが見つかりません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-12-07"
-    },
-    {
-      "id": "M350",
-      "company": "The Business Continuity Institute（BCI）",
-      "title": "BCI日本支部 定例会",
-      "url": "https://thebci.org/news/bci-2020-3.html",
-      "status": "要確認",
-      "http_status": 404,
-      "final_url": "",
-      "note": "ページが見つかりません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-12-07"
-    },
-    {
-      "id": "M390",
-      "company": "クリエーションライン、ULSコンサルティングほか発起企業12社",
-      "title": "AI駆動開発コンソーシアム",
-      "url": "https://www.ai-driven.dev/ai%E9%A7%86%E5%8B%95%E9%96%8B%E7%99%BA%E3%82%B3%E3%83%B3%E3%82%BD%E3%83%BC%E3%82%B7%E3%82%A2%E3%83%A0/",
-      "status": "要確認",
-      "http_status": 404,
-      "final_url": "",
-      "note": "ページが見つかりません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "M416",
@@ -244,18 +90,18 @@
       "http_status": 404,
       "final_url": "",
       "note": "ページが見つかりません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
-      "id": "M99",
-      "company": "Hub Tokyo株式会社",
-      "title": "Impact HUB Tokyo",
-      "url": "https://luma.com/8fs5eeww",
+      "id": "M56",
+      "company": "一般社団法人ベンチャー監査役協会",
+      "title": "ベンチャー監査役協会",
+      "url": "https://marcopolo.work/auditor/",
       "status": "要確認",
-      "http_status": 404,
+      "http_status": null,
       "final_url": "",
-      "note": "ページが見つかりません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-12-07"
+      "note": "応答がありません（時間をおいて2回取り直しても同じでした）",
+      "checked": "2026-12-14"
     },
     {
       "id": "S138",
@@ -266,62 +112,7 @@
       "http_status": 404,
       "final_url": "",
       "note": "ページが見つかりません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-12-07"
-    },
-    {
-      "id": "S146",
-      "company": "NECソリューションイノベータ",
-      "title": "雲乃珈琲（クラウド勉強会）",
-      "url": "https://www.nec-solutioninnovators.co.jp/csr/management/pdf/2025/CHAPTER10.pdf",
-      "status": "要確認",
-      "http_status": 404,
-      "final_url": "",
-      "note": "ページが見つかりません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-12-07"
-    },
-    {
-      "id": "S206",
-      "company": "大林組",
-      "title": "サクヤ ワーキング コミュニティ",
-      "url": "https://www.obayashi.co.jp/news/detail/news20250306_2.html",
-      "status": "要確認",
-      "http_status": null,
-      "final_url": "",
-      "note": "応答がありません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-12-07"
-    },
-    {
-      "id": "S206",
-      "company": "大林組",
-      "title": "サクヤ ワーキング コミュニティ",
-      "url": "https://www.obayashi.co.jp/news/detail/news20250708_1.html",
-      "status": "要確認",
-      "http_status": null,
-      "final_url": "",
-      "note": "応答がありません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-12-07"
-    },
-    {
-      "id": "S214",
-      "company": "本田技研工業（Honda）",
-      "title": "Hondaアルムナイネットワーク",
-      "url": "https://global.honda/jp/career/tag-re-entering-the-company-alumni.html",
-      "status": "要確認",
-      "http_status": 404,
-      "final_url": "",
-      "note": "ページが見つかりません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-12-07"
-    },
-    {
-      "id": "S245",
-      "company": "日揮ホールディングス",
-      "title": "JGC-Connected",
-      "url": "https://www.jgc.com/jp/esg-hsse/social/human-capital/recruting/",
-      "status": "要確認",
-      "http_status": null,
-      "final_url": "",
-      "note": "応答がありません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S269",
@@ -332,51 +123,7 @@
       "http_status": 404,
       "final_url": "",
       "note": "ページが見つかりません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-12-07"
-    },
-    {
-      "id": "S275",
-      "company": "丸紅",
-      "title": "M-Alumni（まるムナイ）",
-      "url": "https://www.marubeni-recruit.com/culture/hr-management",
-      "status": "要確認",
-      "http_status": null,
-      "final_url": "",
-      "note": "応答がありません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-12-07"
-    },
-    {
-      "id": "S325",
-      "company": "電通",
-      "title": "電通アルムナイ・ネットワーク",
-      "url": "https://alumnavi.official-alumni.com/dentsu/",
-      "status": "要確認",
-      "http_status": null,
-      "final_url": "",
-      "note": "応答がありません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-12-07"
-    },
-    {
-      "id": "S442",
-      "company": "ファンケル",
-      "title": "LGBTQ＋アライ",
-      "url": "https://tokyorainbowpride.com/?p=36391",
-      "status": "要確認",
-      "http_status": 404,
-      "final_url": "",
-      "note": "ページが見つかりません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-12-07"
-    },
-    {
-      "id": "S446",
-      "company": "サッポロビール",
-      "title": "Can Stars（キャンスターズ）",
-      "url": "https://www-rhel.sapporobeer.jp/en/sustainability/human/humanresources/diversity",
-      "status": "要確認",
-      "http_status": null,
-      "final_url": "",
-      "note": "ドメインが見つかりません",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S511",
@@ -387,7 +134,7 @@
       "http_status": null,
       "final_url": "",
       "note": "応答がありません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S511",
@@ -398,18 +145,7 @@
       "http_status": null,
       "final_url": "",
       "note": "応答がありません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-12-07"
-    },
-    {
-      "id": "S546",
-      "company": "サイバーエージェント",
-      "title": "3DX（ゲーム事業部横断の3D技術コミュニティ）",
-      "url": "https://www.cyberagent.co.jp/way/features/list/detail/id=27275",
-      "status": "要確認",
-      "http_status": 404,
-      "final_url": "",
-      "note": "ページが見つかりません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S547",
@@ -420,7 +156,18 @@
       "http_status": 404,
       "final_url": "",
       "note": "ページが見つかりません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S552",
+      "company": "LINEヤフー（旧ヤフー）",
+      "title": "モトヤフ（ヤフーのアルムナイ）",
+      "url": "https://about.yahoo.co.jp/info/blog/20170207/motoyahoojapan.html",
+      "status": "要確認",
+      "http_status": null,
+      "final_url": "",
+      "note": "ドメインが見つかりません",
+      "checked": "2026-12-14"
     },
     {
       "id": "S60",
@@ -431,7 +178,7 @@
       "http_status": 404,
       "final_url": "",
       "note": "ページが見つかりません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F288",
@@ -442,7 +189,7 @@
       "http_status": 200,
       "final_url": "https://sp.beach.jp/38FAN/close/",
       "note": "開き先のドメインが変わっています",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F290",
@@ -453,7 +200,18 @@
       "http_status": 200,
       "final_url": "https://sp.beach.jp/ASAHINIKKI/close/",
       "note": "開き先のドメインが変わっています",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "F662",
+      "company": "クオン",
+      "title": "ドラマTalk！―ニッポンのドラマについて話そう―",
+      "url": "https://www.beach.jp/community/JDRAMA/",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://sp.beach.jp/JDRAMA/close/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
     },
     {
       "id": "M188",
@@ -464,7 +222,392 @@
       "http_status": 200,
       "final_url": "https://eoibaraki.org/",
       "note": "開き先のドメインが変わっています",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S293",
+      "company": "GO",
+      "title": "GOランニング部",
+      "url": "https://sg.wantedly.com/companies/GOinc/post_articles/1068574",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S583",
+      "company": "千",
+      "title": "Sen Club（社内部活動）",
+      "url": "https://sg.wantedly.com/companies/sencorp/post_articles/884740",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S583",
+      "company": "千",
+      "title": "Sen Club（社内部活動）",
+      "url": "https://sg.wantedly.com/companies/sencorp/post_articles/897105",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S588",
+      "company": "クリエイティブリソースインスティチュート",
+      "title": "部活動（ゴルフ部、フットサル部、麻雀部、アウトドア部など）",
+      "url": "https://sg.wantedly.com/companies/company_3932835/post_articles/913578",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S588",
+      "company": "クリエイティブリソースインスティチュート",
+      "title": "部活動（ゴルフ部、フットサル部、麻雀部、アウトドア部など）",
+      "url": "https://sg.wantedly.com/companies/company_3932835/post_articles/464050",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S595",
+      "company": "アバント",
+      "title": "部活動（フットサル部、野球部など）",
+      "url": "https://sg.wantedly.com/companies/company_6334990/post_articles/890688",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S595",
+      "company": "アバント",
+      "title": "部活動（フットサル部、野球部など）",
+      "url": "https://sg.wantedly.com/companies/company_6334990/post_articles/867025",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S595",
+      "company": "アバント",
+      "title": "部活動（フットサル部、野球部など）",
+      "url": "https://en-jp.wantedly.com/companies/company_6334990/post_articles/1047625",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S596",
+      "company": "リゾーム",
+      "title": "サークル活動（フットサル部、バンド部、ナゾトキ部、アイドル部など）",
+      "url": "https://sg.wantedly.com/companies/rhizo-me/post_articles/865882",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S596",
+      "company": "リゾーム",
+      "title": "サークル活動（フットサル部、バンド部、ナゾトキ部、アイドル部など）",
+      "url": "https://sg.wantedly.com/companies/rhizo-me/post_articles/892061",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S597",
+      "company": "BREXA Technology",
+      "title": "BREXAランナーズ",
+      "url": "https://sg.wantedly.com/companies/company_3182725/post_articles/1027724",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S598",
+      "company": "共同ピーアール",
+      "title": "サークル活動支援制度（ボードゲーム部、ランニングなど）",
+      "url": "https://sg.wantedly.com/companies/company_5718289/post_articles/1018594",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S599",
+      "company": "エヌイチ",
+      "title": "サウナ部",
+      "url": "https://sg.wantedly.com/companies/company_5706977/post_articles/969482",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S600",
+      "company": "Vuetech",
+      "title": "eスポーツ部",
+      "url": "https://sg.wantedly.com/companies/company_5434713/post_articles/958888",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S609",
+      "company": "ソシアス",
+      "title": "社内勉強会（勉強会プロジェクト、勉強会ライト）",
+      "url": "https://sg.wantedly.com/companies/company_4752142/post_articles/956266",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S609",
+      "company": "ソシアス",
+      "title": "社内勉強会（勉強会プロジェクト、勉強会ライト）",
+      "url": "https://sg.wantedly.com/companies/company_4752142/post_articles/987619",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S609",
+      "company": "ソシアス",
+      "title": "社内勉強会（勉強会プロジェクト、勉強会ライト）",
+      "url": "https://sg.wantedly.com/companies/company_4752142/post_articles/1079588",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S610",
+      "company": "ソシアス",
+      "title": "部活動（ゲーム部、アニメ部、サーフィン部、バドミントン部など）",
+      "url": "https://en-jp.wantedly.com/companies/company_4752142",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S610",
+      "company": "ソシアス",
+      "title": "部活動（ゲーム部、アニメ部、サーフィン部、バドミントン部など）",
+      "url": "https://sg.wantedly.com/companies/company_4752142/post_articles/1099642",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S611",
+      "company": "ホライズンテクノロジー",
+      "title": "学びの共有会",
+      "url": "https://sg.wantedly.com/companies/company_3099134/post_articles/947043",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S611",
+      "company": "ホライズンテクノロジー",
+      "title": "学びの共有会",
+      "url": "https://sg.wantedly.com/companies/company_3099134/post_articles/973811",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S612",
+      "company": "カケハシ",
+      "title": "エンジニアの社内勉強会（チーム間アーキテクチャ共有会、データ基盤勉強会ほか）",
+      "url": "https://sg.wantedly.com/companies/kakehashi/post_articles/466571",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S613",
+      "company": "JoBins",
+      "title": "部活動（喫茶倶楽部、フットサル部、英語部、ボードゲーム部、イベント部）",
+      "url": "https://sg.wantedly.com/companies/jobins/post_articles/978238",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S615",
+      "company": "ファミリーコーポレーション",
+      "title": "社員発案の勉強会（CAD勉強会、宅建勉強会、営業スキルアップ勉強会）",
+      "url": "https://sg.wantedly.com/companies/familycorporation/post_articles/964811",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S616",
+      "company": "インタースペース",
+      "title": "IS学び場",
+      "url": "https://sg.wantedly.com/companies/interspace/post_articles/425590",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S623",
+      "company": "ウィルゲート",
+      "title": "部活動（キテレツGATE、暮らしGATE）",
+      "url": "https://sg.wantedly.com/companies/willgate2/post_articles/63163",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S624",
+      "company": "オータム",
+      "title": "フットサル部",
+      "url": "https://en-jp.wantedly.com/companies/company_6697721/post_articles/988418",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S625",
+      "company": "ミストソリューション",
+      "title": "部活（フットサル部、バスケ部、超人部）",
+      "url": "https://en-jp.wantedly.com/companies/company_7937668/post_articles/543467",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S625",
+      "company": "ミストソリューション",
+      "title": "部活（フットサル部、バスケ部、超人部）",
+      "url": "https://sg.wantedly.com/companies/company_7937668",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S626",
+      "company": "HARE JAPAN",
+      "title": "フットサル部",
+      "url": "https://en-jp.wantedly.com/companies/company_5979999/post_articles/1050616",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S627",
+      "company": "アライドアーキテクツ",
+      "title": "部活動（ポーカー部、釣り部、フットサル部、サウナ部、ボドゲ部）",
+      "url": "https://en-jp.wantedly.com/companies/AlliedArchitects/post_articles/1050815",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S628",
+      "company": "トランスコスモス",
+      "title": "DI事業本部の部活動（野球観戦部、バレーボール部、プロレス研究部など）",
+      "url": "https://en-jp.wantedly.com/companies/transcosmos_di/post_articles/1017197",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S628",
+      "company": "トランスコスモス",
+      "title": "DI事業本部の部活動（野球観戦部、バレーボール部、プロレス研究部など）",
+      "url": "https://en-jp.wantedly.com/companies/transcosmos_di/post_articles/1044198",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S629",
+      "company": "Out-Loop",
+      "title": "部活動（釣り部、ジョギング部など）",
+      "url": "https://en-jp.wantedly.com/companies/company_2255170/post_articles/1084389",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S630",
+      "company": "ジェイエムテクノロジー",
+      "title": "部活動（テーブルメイト部、ゴルフ部、釣り部、ボードゲーム部など）",
+      "url": "https://en-jp.wantedly.com/companies/company_568425/post_articles/1041364",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
     },
     {
       "id": "F04",
@@ -475,7 +618,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F04",
@@ -486,7 +629,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動アクセスを断るサイトです（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F04",
@@ -497,7 +640,7 @@
       "http_status": 503,
       "final_url": "",
       "note": "自動アクセスを断るサイトです（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F06",
@@ -508,7 +651,7 @@
       "http_status": 404,
       "final_url": "",
       "note": "自動アクセスを断るサイトです（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F06",
@@ -519,7 +662,7 @@
       "http_status": 404,
       "final_url": "",
       "note": "自動アクセスを断るサイトです（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F08",
@@ -530,7 +673,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F104",
@@ -541,7 +684,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F11",
@@ -552,7 +695,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F110",
@@ -563,7 +706,7 @@
       "http_status": 405,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F125",
@@ -574,7 +717,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F138",
@@ -585,7 +728,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F14",
@@ -596,7 +739,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F151",
@@ -607,7 +750,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F17",
@@ -618,7 +761,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F170",
@@ -629,7 +772,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F185",
@@ -640,7 +783,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F202",
@@ -651,7 +794,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F22",
@@ -662,7 +805,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F23",
@@ -673,7 +816,7 @@
       "http_status": 429,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F235",
@@ -684,7 +827,7 @@
       "http_status": 404,
       "final_url": "",
       "note": "自動アクセスを断るサイトです（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F24",
@@ -695,7 +838,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F245",
@@ -706,7 +849,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F250",
@@ -717,7 +860,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F250",
@@ -728,7 +871,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F251",
@@ -739,7 +882,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F260",
@@ -750,29 +893,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
-    },
-    {
-      "id": "F306",
-      "company": "セガ",
-      "title": "SEGA FOOTBALL CLUB CHAMPIONS【サカつく・新創造球會】2025 Official（公式Discord）",
-      "url": "https://gamebiz.jp/news/411858",
-      "status": "拒否",
-      "http_status": 403,
-      "final_url": "",
-      "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
-    },
-    {
-      "id": "F306",
-      "company": "セガ",
-      "title": "SEGA FOOTBALL CLUB CHAMPIONS【サカつく・新創造球會】2025 Official（公式Discord）",
-      "url": "https://gamebiz.jp/news/432190",
-      "status": "拒否",
-      "http_status": 403,
-      "final_url": "",
-      "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F334",
@@ -783,7 +904,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F346",
@@ -794,7 +915,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F366",
@@ -805,7 +926,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F366",
@@ -816,7 +937,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F367",
@@ -827,7 +948,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F371",
@@ -838,7 +959,7 @@
       "http_status": 405,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F403",
@@ -849,7 +970,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F436",
@@ -860,7 +981,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F436",
@@ -871,7 +992,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F458",
@@ -882,7 +1003,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F459",
@@ -893,7 +1014,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F465",
@@ -904,7 +1025,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F465",
@@ -915,7 +1036,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F470",
@@ -926,7 +1047,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F495",
@@ -937,7 +1058,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F495",
@@ -948,7 +1069,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F521",
@@ -959,7 +1080,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F543",
@@ -970,7 +1091,7 @@
       "http_status": 404,
       "final_url": "",
       "note": "自動アクセスを断るサイトです（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F543",
@@ -981,7 +1102,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動アクセスを断るサイトです（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F543",
@@ -992,7 +1113,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動アクセスを断るサイトです（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F55",
@@ -1003,7 +1124,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F559",
@@ -1014,7 +1135,7 @@
       "http_status": 429,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F560",
@@ -1025,7 +1146,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F560",
@@ -1036,18 +1157,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
-    },
-    {
-      "id": "F563",
-      "company": "富士フイルム",
-      "title": "House of Photography in Metaverse のコミュニティ",
-      "url": "https://houseofphotography-jp.fujifilm.com/contents/community/community-6501/",
-      "status": "拒否",
-      "http_status": 429,
-      "final_url": "",
-      "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F58",
@@ -1058,7 +1168,18 @@
       "http_status": 404,
       "final_url": "",
       "note": "自動アクセスを断るサイトです（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "F584",
+      "company": "トヨタ自動車（LEXUS）",
+      "title": "LEXUS OVERTRAIL CAMP",
+      "url": "https://kuruma-news.jp/post/691288",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
     },
     {
       "id": "F586",
@@ -1069,7 +1190,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F594",
@@ -1080,18 +1201,62 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
-      "id": "F71",
-      "company": "サッポロビール",
-      "title": "YEBISU BEER TOWN（ヱビスビアタウン）",
-      "url": "https://ybt.sapporobeer.jp/announcements/oribu9nxfbxeqtvm",
+      "id": "F612",
+      "company": "シマノ",
+      "title": "Sephia LIMITED OWNER's CLUB（セフィアリミテッドオーナーズクラブ）",
+      "url": "https://fish.shimano.com/ja-JP/content/special_contents/sephia_owners/index.html",
       "status": "拒否",
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "F650",
+      "company": "Smartsheet",
+      "title": "Smartsheet 日本語コミュニティー（Smartsheet ユーザー会）",
+      "url": "https://community.smartsheet.com/discussion/117161/smartsheet-日本語コミュニティーを開設",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "F650",
+      "company": "Smartsheet",
+      "title": "Smartsheet 日本語コミュニティー（Smartsheet ユーザー会）",
+      "url": "https://community.smartsheet.com/discussion/125246/smartsheet-オンラインユーザー会を7-25に開催します",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "F651",
+      "company": "Alteryx",
+      "title": "東京Alteryxユーザーグループ（AUG in Tokyo）",
+      "url": "https://community.alteryx.com/de/events/1412329-10-2-%E6%9C%A8-%E7%AC%AC25%E5%9B%9Ealteryx%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E4%BC%9A-%E4%B8%96%E7%95%8C%E7%B5%B1%E8%A8%88day",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "F651",
+      "company": "Alteryx",
+      "title": "東京Alteryxユーザーグループ（AUG in Tokyo）",
+      "url": "https://community.alteryx.com/ja/discussion/1429098/alteryx-user-group-meeting-round-up-2026",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
     },
     {
       "id": "F86",
@@ -1102,7 +1267,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動アクセスを断るサイトです（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "F86",
@@ -1113,7 +1278,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "M125",
@@ -1124,7 +1289,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "M13",
@@ -1135,7 +1300,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "M140",
@@ -1146,7 +1311,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "M140",
@@ -1157,7 +1322,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "M140",
@@ -1168,7 +1333,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "M158",
@@ -1179,7 +1344,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "M168",
@@ -1190,7 +1355,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "M168",
@@ -1201,7 +1366,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "M17",
@@ -1212,7 +1377,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "M180",
@@ -1223,7 +1388,18 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "M240",
+      "company": "ミナジン（kubellパートナー）",
+      "title": "MINAGINE Lab（ミナジンラボ）",
+      "url": "https://minagine.jp/lab/",
+      "status": "拒否",
+      "http_status": 429,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
     },
     {
       "id": "M257",
@@ -1234,7 +1410,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "M27",
@@ -1245,7 +1421,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "M352",
@@ -1256,7 +1432,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "M391",
@@ -1267,7 +1443,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "M419",
@@ -1278,7 +1454,18 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "M425",
+      "company": "一般社団法人Linklop",
+      "title": "Linklop（公認会計士受験生のキャリア支援コミュニティ）",
+      "url": "https://www.linklop.or.jp/",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
     },
     {
       "id": "M48",
@@ -1289,7 +1476,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "M50",
@@ -1300,7 +1487,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S01",
@@ -1311,7 +1498,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S05",
@@ -1322,7 +1509,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S100",
@@ -1333,7 +1520,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S100",
@@ -1344,7 +1531,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S100",
@@ -1355,7 +1542,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S102",
@@ -1366,7 +1553,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S170",
@@ -1377,7 +1564,18 @@
       "http_status": 429,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S179",
+      "company": "ソニーグループ",
+      "title": "ソニー友の会",
+      "url": "https://plus.onecareer.jp/articles/257",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
     },
     {
       "id": "S180",
@@ -1388,7 +1586,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S189",
@@ -1399,7 +1597,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S189",
@@ -1410,7 +1608,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S195",
@@ -1421,7 +1619,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S195",
@@ -1432,7 +1630,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S202",
@@ -1443,7 +1641,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S210",
@@ -1454,7 +1652,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S210",
@@ -1465,7 +1663,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S210",
@@ -1476,7 +1674,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S211",
@@ -1487,7 +1685,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S211",
@@ -1498,7 +1696,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S236",
@@ -1509,7 +1707,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S258",
@@ -1520,7 +1718,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S258",
@@ -1531,7 +1729,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S259",
@@ -1542,7 +1740,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S270",
@@ -1553,7 +1751,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S277",
@@ -1564,7 +1762,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S288",
@@ -1575,7 +1773,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S289",
@@ -1586,7 +1784,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S289",
@@ -1597,7 +1795,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S302",
@@ -1608,7 +1806,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S303",
@@ -1619,7 +1817,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S304",
@@ -1630,7 +1828,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S305",
@@ -1641,7 +1839,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S306",
@@ -1652,7 +1850,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S314",
@@ -1663,7 +1861,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S317",
@@ -1674,7 +1872,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S321",
@@ -1685,7 +1883,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S321",
@@ -1696,7 +1894,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S321",
@@ -1707,7 +1905,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S326",
@@ -1718,7 +1916,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S362",
@@ -1729,18 +1927,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
-    },
-    {
-      "id": "S371",
-      "company": "アクサ生命保険",
-      "title": "アクサ・プライド・ジャパン",
-      "url": "https://www.axa.co.jp/recruitment/career/ourworkingstyle/diversity",
-      "status": "拒否",
-      "http_status": 403,
-      "final_url": "",
-      "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S381",
@@ -1751,7 +1938,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S381",
@@ -1762,7 +1949,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S393",
@@ -1773,7 +1960,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S394",
@@ -1784,7 +1971,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S394",
@@ -1795,7 +1982,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S395",
@@ -1806,7 +1993,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S397",
@@ -1817,7 +2004,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S397",
@@ -1828,7 +2015,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S397",
@@ -1839,7 +2026,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S417",
@@ -1850,18 +2037,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
-    },
-    {
-      "id": "S425",
-      "company": "アクサ生命保険",
-      "title": "社員ネットワーク（ERG）：Japan Woman@AXA、Working Parents、Deaf Sign Language",
-      "url": "https://www.axa.co.jp/recruitment/career/ourworkingstyle/diversity",
-      "status": "拒否",
-      "http_status": 403,
-      "final_url": "",
-      "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S430",
@@ -1872,7 +2048,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S441",
@@ -1883,7 +2059,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S441",
@@ -1894,7 +2070,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S443",
@@ -1905,7 +2081,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S443",
@@ -1916,7 +2092,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S443",
@@ -1927,7 +2103,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S447",
@@ -1938,7 +2114,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S477",
@@ -1949,7 +2125,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S489",
@@ -1960,7 +2136,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S509",
@@ -1971,7 +2147,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S509",
@@ -1982,7 +2158,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S510",
@@ -1993,7 +2169,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S510",
@@ -2004,7 +2180,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S514",
@@ -2015,7 +2191,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S520",
@@ -2026,7 +2202,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S521",
@@ -2037,7 +2213,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S521",
@@ -2048,7 +2224,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S532",
@@ -2059,7 +2235,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S532",
@@ -2070,7 +2246,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S533",
@@ -2081,7 +2257,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S534",
@@ -2092,7 +2268,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S534",
@@ -2103,7 +2279,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S537",
@@ -2114,7 +2290,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S539",
@@ -2125,7 +2301,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S539",
@@ -2136,7 +2312,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S539",
@@ -2147,7 +2323,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S540",
@@ -2158,7 +2334,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S540",
@@ -2169,7 +2345,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S540",
@@ -2180,7 +2356,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S541",
@@ -2191,7 +2367,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S541",
@@ -2202,7 +2378,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S548",
@@ -2213,7 +2389,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S548",
@@ -2224,7 +2400,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S548",
@@ -2235,7 +2411,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S549",
@@ -2246,7 +2422,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S549",
@@ -2257,7 +2433,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S550",
@@ -2268,7 +2444,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S550",
@@ -2279,7 +2455,271 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S553",
+      "company": "ユーザベース（NewsPicks）",
+      "title": "iOS勉強会",
+      "url": "https://tech.uzabase.com/entry/2023/08/14/175143",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S554",
+      "company": "ユーザベース（NewsPicks）",
+      "title": "Android知見共有会",
+      "url": "https://tech.uzabase.com/entry/2023/08/14/175143",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S555",
+      "company": "ユーザベース（NewsPicks）",
+      "title": "AI論文読み会",
+      "url": "https://tech.uzabase.com/entry/2023/08/14/175143",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S557",
+      "company": "サイボウズ",
+      "title": "QA勉強会支援チーム「ミネルヴァ」",
+      "url": "https://blog.cybozu.io/entry/2021/02/19/080000",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S557",
+      "company": "サイボウズ",
+      "title": "QA勉強会支援チーム「ミネルヴァ」",
+      "url": "https://blog.cybozu.io/entry/2018/05/22/080000",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S557",
+      "company": "サイボウズ",
+      "title": "QA勉強会支援チーム「ミネルヴァ」",
+      "url": "https://blog.cybozu.io/entry/2025/10/03/080000",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S560",
+      "company": "ユーザベース（NewsPicks）",
+      "title": "ゆる frontend 共有会",
+      "url": "https://tech.uzabase.com/entry/2023/08/14/175143",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S561",
+      "company": "ユーザベース（NewsPicks）",
+      "title": "ABテスト輪読会",
+      "url": "https://tech.uzabase.com/entry/2023/08/14/175143",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S562",
+      "company": "秋田エプソン",
+      "title": "ササエル・プロジェクト",
+      "url": "https://corporate.epson/ja/about/network/domestic/akitaepson/company/img/Support_Project.pdf",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S563",
+      "company": "サイボウズ",
+      "title": "モバイルまつり",
+      "url": "https://blog.cybozu.io/entry/2025/03/07/170000",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S563",
+      "company": "サイボウズ",
+      "title": "モバイルまつり",
+      "url": "https://blog.cybozu.io/entry/2026/07/31/080000",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S569",
+      "company": "サイボウズ",
+      "title": "ユーザーリサーチ勉強会",
+      "url": "https://blog.cybozu.io/entry/2022/02/10/170000",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S569",
+      "company": "サイボウズ",
+      "title": "ユーザーリサーチ勉強会",
+      "url": "https://blog.cybozu.io/entry/2022/08/03/080000",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S570",
+      "company": "サイボウズ",
+      "title": "QA Gathering Day",
+      "url": "https://blog.cybozu.io/entry/2025/08/18/141500",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S570",
+      "company": "サイボウズ",
+      "title": "QA Gathering Day",
+      "url": "https://blog.cybozu.io/entry/2023/08/07/080000",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S570",
+      "company": "サイボウズ",
+      "title": "QA Gathering Day",
+      "url": "https://blog.cybozu.io/entry/2024/07/13/080000",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S571",
+      "company": "ユーザベース（NewsPicks）",
+      "title": "インフラ・運用勉強会",
+      "url": "https://tech.uzabase.com/entry/2023/08/14/175143",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S572",
+      "company": "ユーザベース（NewsPicks）",
+      "title": "ポートフォリオ発表会",
+      "url": "https://tech.uzabase.com/entry/2023/08/14/175143",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S580",
+      "company": "ZOZO",
+      "title": "ZOZOTOWN部バックエンド勉強会",
+      "url": "https://techblog.zozo.com/entry/backend-study-session",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S585",
+      "company": "ロバート・ウォルターズ・ジャパン",
+      "title": "Pride ERG",
+      "url": "https://www.robertwalters.co.jp/en/about-us/equity-diversity-and-inclusion.html",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S589",
+      "company": "NECソリューションイノベータ",
+      "title": "喫茶OCI",
+      "url": "https://blogs.oracle.com/opnjapan/opn-engineer-spotlight23",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S591",
+      "company": "ウェイブ",
+      "title": "部活動・同好会（テレビゲーム部、ボードゲーム部など）",
+      "url": "https://blog.wwwave.jp/entry/2025/06/11/161433",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S591",
+      "company": "ウェイブ",
+      "title": "部活動・同好会（テレビゲーム部、ボードゲーム部など）",
+      "url": "https://blog.wwwave.jp/entry/2026/11/26/124148",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "S618",
+      "company": "エムオーテックス",
+      "title": "MOTEX Tech Scope",
+      "url": "https://tech.motex.co.jp/entry/2026/08/07/172408",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
     },
     {
       "id": "S64",
@@ -2290,7 +2730,7 @@
       "http_status": 429,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S66",
@@ -2301,7 +2741,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "S93",
@@ -2312,7 +2752,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     }
   ]
 }
