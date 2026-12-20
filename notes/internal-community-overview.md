@@ -80,6 +80,9 @@ Minto の部活動制度は8部が活動し、93名が所属しています（�
 - 会社の理念を語り合う場：[ビジョン浸透の社内コミュニティ](/notes/vision-internal-community/)
 - 社員の健康を支え合う場：[健康・ウェルビーイングの社内コミュニティ](/notes/employee-wellbeing-community/)
 - 長く続いている場：[成熟期の社内コミュニティ](/notes/mature-internal-community/)
+- 参加を増やす工夫：[社内コミュニティを活性化する](/notes/internal-community-activation/)
+- 運営の担い手：[コミュニティマネージャーの役割](/notes/community-manager-role/)
+- 成果の測り方：[コミュニティのKPI](/notes/community-kpi/)
 - 業種ごとの場：[製薬会社](/notes/pharma-internal-community/)、[銀行・保険・証券](/notes/finance-internal-community/)、[コンサル会社](/notes/consulting-internal-community/)
 
 ## 次の一歩
