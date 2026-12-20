@@ -399,14 +399,16 @@ def old_source_note(c):
     return f'<p class="case-old">出典は{esc(fmt_month(v))}のもので、いまは変わっている可能性があります。</p>'
 
 
-def rel_card(o, click):
-    """近い事例のカード。一覧のカードと同じく、右上に最初の目的の絵を丸の中に置き、下に目的の札（絵つき、2つまで）。"""
+def rel_card(o, click, rel="../../", href=None):
+    """近い事例のカード。一覧のカードと同じく、右上に最初の目的の絵を丸の中に置き、下に目的の札（絵つき、2つまで）。
+    rel はサイトの根元までの相対パス、href は事例ページへのリンク（既定は事例ページどうしの ../ID/）。図鑑ノートの「関連する事例」でも使う"""
     icon = lambda p: PURPOSE_ICONS.get(p, "1f4cc")
+    href = href or f"../{o['ID']}/"
     pt = shorten(o.get("工夫のポイント") or o.get("主な施策") or "", 34)
     p0 = o["_purpose"][0] if o["_purpose"] else ""
-    emo = f'<span class="rel-emo"><img src="../../assets/emoji/{icon(p0)}.png" alt="" width="28" height="28"></span>' if p0 else ""
-    tags = "".join(f'<li><img src="../../assets/emoji/{icon(p)}.png" alt="" width="14" height="14">{esc(p)}</li>' for p in o["_purpose"][:2])
-    return (f'<a class="rel" href="../{esc(o["ID"])}/" data-goatcounter-click="{esc(click)}">{emo}'
+    emo = f'<span class="rel-emo"><img src="{rel}assets/emoji/{icon(p0)}.png" alt="" width="28" height="28"></span>' if p0 else ""
+    tags = "".join(f'<li><img src="{rel}assets/emoji/{icon(p)}.png" alt="" width="14" height="14">{esc(p)}</li>' for p in o["_purpose"][:2])
+    return (f'<a class="rel" href="{esc(href)}" data-goatcounter-click="{esc(click)}">{emo}'
             f'<span class="rel-top">{type_badge(o.get("種別"))}</span><small>{esc(o["企業名"])}</small>'
             f'<strong>{phrase(o["_title"])}</strong>{f"<span class=rel-point>{esc(pt)}</span>" if pt else ""}'
             f'{f"<ul class=rel-tags>{tags}</ul>" if tags else ""}</a>')

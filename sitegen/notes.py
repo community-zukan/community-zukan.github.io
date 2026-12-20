@@ -1,5 +1,7 @@
 """図鑑ノート（テーマごとに事例を読み比べる記事）：notes/*.md の読み込みと、記事・一覧のページ。"""
 
+import math
+
 from .core import *  # noqa: F401,F403
 from . import core
 from .parts import *  # noqa: F401,F403
@@ -58,12 +60,20 @@ def load_notes(cases=None):
     return notes
 
 
-def note_inline(text):
+CASE_LINK = re.compile(r"^/cases/([^/]+)/$")
+
+
+def note_inline(text, known=None):
+    """段落の中の書き方。[文字](/cases/ID/) は事例ページへのリンク。known（掲載中の事例IDの集まり）を渡したとき、
+    掲載していない事例へのリンクは文字だけにする（事例が取り下げられても、記事にリンク切れを残さない）。"""
     out = esc(text)
     out = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", out)
 
     def link(m):
         label, url = m.group(1), m.group(2)
+        cm = CASE_LINK.match(url)
+        if cm and known is not None and cm.group(1) not in known:
+            return label
         ext = url.startswith("http") and not url.startswith("https://community-zukan.github.io")
         attrs = ' target="_blank" rel="noopener"' if ext else ""
         mark = "\u2060↗" if ext else ""
@@ -71,25 +81,25 @@ def note_inline(text):
     return re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", link, out)
 
 
-def note_blocks(text):
+def note_blocks(text, known=None):
     html_out = []
     for block in re.split(r"\n\s*\n", text.strip()):
         lines = [l for l in block.split("\n") if l.strip()]
         if not lines:
             continue
         if lines[0].startswith("### "):
-            html_out.append(f"<h3>{note_inline(lines[0][4:].strip())}</h3>")
+            html_out.append(f"<h3>{note_inline(lines[0][4:].strip(), known)}</h3>")
             lines = lines[1:]
         elif lines[0].startswith("## "):
             title = lines[0][3:].strip()
-            html_out.append(f'<h2 id="{esc(title)}">{note_inline(title)}</h2>')
+            html_out.append(f'<h2 id="{esc(title)}">{note_inline(title, known)}</h2>')
             lines = lines[1:]
         if not lines:
             continue
         if all(l.startswith("- ") for l in lines):
-            html_out.append("<ul>" + "".join(f"<li>{note_inline(l[2:].strip())}</li>" for l in lines) + "</ul>")
+            html_out.append("<ul>" + "".join(f"<li>{note_inline(l[2:].strip(), known)}</li>" for l in lines) + "</ul>")
         else:
-            html_out.append("<p>" + "<br>".join(note_inline(l.strip()) for l in lines) + "</p>")
+            html_out.append("<p>" + "<br>".join(note_inline(l.strip(), known) for l in lines) + "</p>")
     return "\n".join(html_out)
 
 
@@ -109,16 +119,157 @@ def note_cases(n, by_id):
 
 
 def note_html(cfg, n, by_id, rel):
-    parts = re.split(r"^:::case\s+(\S+)\s*\n(.*?)^:::\s*$", n["body"], flags=re.M | re.S)
-    out = [note_blocks(parts[0])]
+    body = auto_link_body(n, by_id)
+    parts = re.split(r"^:::case\s+(\S+)\s*\n(.*?)^:::\s*$", body, flags=re.M | re.S)
+    known = set(by_id)
+    out = [note_blocks(parts[0], known)]
     num = 0
     for i in range(1, len(parts), 3):
         c = by_id.get(parts[i])
         if c:
             num += 1
-            out.append(note_pick(cfg, c, note_blocks(parts[i + 1]), num, rel))
-        out.append(note_blocks(parts[i + 2]))
+            out.append(note_pick(cfg, c, note_blocks(parts[i + 1], known), num, rel))
+        out.append(note_blocks(parts[i + 2], known))
     return "\n".join(out)
+
+
+# ---------- 本文から事例ページへのリンクと「関連する事例」（2026-12-20） ----------
+# 図鑑ノートに来た人が、記事から個別の事例ページへ回れるようにする（GoatCounter で、来た元の1位が図鑑自身だったため）。
+# - 本文で、カードにしていないほかの事例に触れるときは [文字](/cases/ID/) でリンクする（_guide.md）。
+# - 書き忘れに備えて、本文の「」で囲んだ言葉が掲載中の事例のコミュニティ名とぴったり同じなら、最初の1か所を自動でリンクする
+#   （企業名は、ツールの会社や同じ会社のほかの事例と取り違えるため、自動ではつながない）。
+# - 記事の終わりに「関連する事例」を6件：本文でリンクした事例を先に、残りは記事の題名・説明・見出しと、紹介した事例の中身に近い事例。
+
+NOTE_RELATED_MAX = 6
+_MASK = re.compile(r"^:::case.*?^:::\s*$|^#.*$|\[[^\]]*\]\([^)]*\)", re.M | re.S)
+
+
+def _masked_spans(body):
+    return [m.span() for m in _MASK.finditer(body)]
+
+
+def auto_link_body(n, by_id):
+    """本文の「コミュニティ名」を、その事例ページへのリンクにする（記事ごとに1事例1か所。カードにした事例と、すでにリンクした事例は除く）。"""
+    body = n["body"]
+    names = {}
+    for c in by_id.values():
+        name = c.get("コミュニティ名") or ""
+        if len(name) >= 3:
+            names.setdefault(name, []).append(c["ID"])
+    done = set(n["ids"]) | set(re.findall(r"\]\(/cases/([^/)]+)/\)", body))
+    spans = _masked_spans(body)
+    edits = []
+    for m in re.finditer(r"「([^」\n]{3,60})」", body):
+        ids = names.get(m.group(1))
+        if not ids or len(ids) != 1 or ids[0] in done:
+            continue
+        if any(a <= m.start() < b for a, b in spans):
+            continue
+        done.add(ids[0])
+        edits.append((m.start(1), m.end(1), ids[0]))
+    for a, b, i in reversed(edits):
+        body = body[:a] + f"[{body[a:b]}](/cases/{i}/)" + body[b:]
+    return body
+
+
+def note_linked_ids(n, by_id):
+    """本文（自動のリンクを含む）でリンクした掲載中の事例。カードにした事例は除き、出てきた順。"""
+    out = []
+    for i in re.findall(r"\]\(/cases/([^/)]+)/\)", auto_link_body(n, by_id)):
+        if i in by_id and i not in n["ids"] and i not in out:
+            out.append(i)
+    return out
+
+
+_BIGRAM_SPLIT = re.compile(r"[\s、。・「」『』（）()［］\[\]！!？?：:,.／/\-—〜~0-9０-９%％]+")
+
+
+def _bigrams(text):
+    out = []
+    for chunk in _BIGRAM_SPLIT.split((text or "").lower()):
+        out.extend(chunk[i:i + 2] for i in range(len(chunk) - 1))
+    return out
+
+
+_VEC_CACHE = {}
+
+
+def _case_vectors(by_id):
+    """事例ごとの文字の2つ組（bigram）の重み（TF-IDF）。業種も入れて、業界の記事で同じ業界の事例が近くなるようにする"""
+    key = id(by_id)
+    if key in _VEC_CACHE:
+        return _VEC_CACHE[key]
+    docs = {}
+    for i, c in by_id.items():
+        text = " ".join(c.get(k, "") or "" for k in ["コミュニティ名", "業種", "主な施策", "工夫のポイント", "活動の型", "目的", "検索用キーワード", "ツール"])
+        cnt = {}
+        for g in _bigrams(text):
+            cnt[g] = cnt.get(g, 0) + 1
+        docs[i] = cnt
+    df = {}
+    for cnt in docs.values():
+        for g in cnt:
+            df[g] = df.get(g, 0) + 1
+    total = len(docs)
+    idf = {g: math.log(total / (1 + d)) for g, d in df.items()}
+    vecs = {i: _unit({g: k * idf[g] for g, k in cnt.items()}) for i, cnt in docs.items()}
+    _VEC_CACHE.clear()
+    _VEC_CACHE[key] = (vecs, idf)
+    return vecs, idf
+
+
+def _unit(v):
+    z = math.sqrt(sum(x * x for x in v.values())) or 1.0
+    return {g: x / z for g, x in v.items()}
+
+
+def note_related(n, by_id, limit=NOTE_RELATED_MAX):
+    """記事の終わりの「関連する事例」。本文でリンクした事例を先に並べ、残りを記事に近い事例で埋める。
+    近さ：記事の題名・説明・問い・見出しと、紹介した事例（カード）の中身を合わせた文字の2つ組の重みとの近さ。
+    記事の種別（kind）が1つの種別なら、その種別の事例だけから選ぶ。紹介した事例の半分以上が同じ業種なら、その業種を少し優先する。"""
+    picked = note_linked_ids(n, by_id)[:limit]
+    if len(picked) >= limit:
+        return [by_id[i] for i in picked]
+    vecs, idf = _case_vectors(by_id)
+    heads = " ".join(re.findall(r"^##+\s*(.*)$", n["body"], re.M))
+    q = {}
+    for g in _bigrams(" ".join([n["title"], n["description"], n["question"], heads])):
+        q[g] = q.get(g, 0) + idf.get(g, 0)
+    q = _unit(q)
+    carded = [i for i in n["ids"] if i in vecs]
+    for i in carded:
+        for g, x in vecs[i].items():
+            q[g] = q.get(g, 0) + 0.5 * x / len(carded)
+    kinds = set(TYPE_ORDER)
+    kind = n["kind"] if n["kind"] in kinds else ""
+    inds = [by_id[i].get("_industry") for i in carded if by_id[i].get("_industry")]
+    top_ind = max(set(inds), key=inds.count) if inds else ""
+    if top_ind and inds.count(top_ind) * 2 < len(carded):
+        top_ind = ""
+    skip = set(n["ids"]) | set(picked)
+    scored = []
+    for i, v in vecs.items():
+        c = by_id[i]
+        if i in skip or (kind and c.get("種別") != kind):
+            continue
+        sim = sum(x * v.get(g, 0) for g, x in q.items())
+        if top_ind and c.get("_industry") == top_ind:
+            sim += 0.05
+        scored.append((-sim, i))
+    scored.sort()
+    picked += [i for _, i in scored[:limit - len(picked)]]
+    return [by_id[i] for i in picked]
+
+
+def note_related_html(n, by_id, rel):
+    from .pages import rel_card  # pages が notes を読み込むので、ここで読む
+    cs = note_related(n, by_id)
+    if not cs:
+        return ""
+    cards = "".join(rel_card(o, f"note-related/{n['slug']}", rel, f"{rel}cases/{o['ID']}/") for o in cs)
+    lead = "この記事の事例と近い取り組みです。本文で触れた事例も、ここから開けます。"
+    return (f'<section class="note-related" id="related"><h2><img src="{rel}assets/emoji/1f517.png" alt="" width="24" height="24">関連する事例</h2>'
+            f'<p class="note-related-lead">{lead}</p><div class="rel-grid">{cards}</div></section>')
 
 
 def note_title_html(t):
@@ -201,6 +352,7 @@ def build_note(cfg, n, notes, by_id, og_notes):
 {note_html(cfg, n, by_id, rel)}
   </div>
   {ai_line(rel, "自社で始めるなら？この記事の事例をもとに、コミュニティAIに相談する", "note/" + n["slug"], note_ai_anchor(n, cs))}
+  {note_related_html(n, by_id, rel)}
   <p class="note-end">紹介した取り組みは、出典が公開された時点のものです。くわしくは各事例のページの出典をご覧ください。</p>
   {more}
 </article>
